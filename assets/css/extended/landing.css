@@ -258,17 +258,13 @@
 }
 
 .landing-proof p,
-.landing-context,
-.cv-summary,
-.cv-block > p,
-.cv-role > p:not(.cv-meta):not(.cv-org) {
+.landing-context {
     color: var(--content);
     font-size: 16px;
     line-height: 1.7;
 }
 
-.landing-proof p,
-.cv-role > p:last-child {
+.landing-proof p {
     margin: 0;
 }
 
@@ -283,8 +279,6 @@
 
 .landing-work h3 a:hover,
 .landing-writing a:hover,
-.cv-links a:hover,
-.cv-role a:hover,
 .landing-services-note a:hover,
 .landing-note a:hover {
     text-decoration: underline;
@@ -325,58 +319,6 @@
     color: var(--secondary);
     font-size: 14px;
     font-weight: 600;
-}
-
-.cv-meta,
-.cv-links {
-    color: var(--secondary);
-    font-size: 14px;
-}
-
-.cv-meta {
-    margin-top: 10px;
-}
-
-.cv-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 18px;
-    margin-top: 16px;
-}
-
-.cv-block {
-    padding: 32px 0;
-    border-top: 1px solid var(--tertiary);
-}
-
-.cv-role + .cv-role {
-    margin-top: 26px;
-}
-
-.cv-role h3 {
-    margin: 0;
-    font-size: 18px;
-}
-
-.cv-org {
-    margin: 4px 0 0;
-    font-weight: 600;
-}
-
-.cv-role .cv-meta {
-    margin-top: 2px;
-}
-
-.cv-role ul {
-    margin: 10px 0 0;
-    padding-left: 18px;
-}
-
-.cv-role li {
-    margin-top: 8px;
-    color: var(--content);
-    font-size: 15px;
-    line-height: 1.65;
 }
 
 .header-social {

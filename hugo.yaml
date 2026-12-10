@@ -14,12 +14,9 @@ languages:
         text: "[Niezależne projekty](/services/)"
     menu:
       main:
-        - name: CV
-          url: /cv/
-          weight: 10
         - name: Blog
           url: /posts/
-          weight: 20
+          weight: 10
         - name: Kontakt
           url: /#kontakt
           weight: 30
@@ -47,12 +44,9 @@ languages:
         text: "[Independent projects](/en/services/)"
     menu:
       main:
-        - name: CV
-          url: /en/cv/
-          weight: 10
         - name: Blog
           url: /en/posts/
-          weight: 20
+          weight: 10
         - name: Contact
           url: /en/#kontakt
           weight: 30
