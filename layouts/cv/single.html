@@ -1,0 +1,91 @@
+{{ define "main" }}
+{{ $copy := index site.Data.cv .Lang }}
+<div class="business-landing cv-page">
+  <section class="landing-hero" aria-labelledby="cv-title">
+    <div class="landing-hero-layout">
+      <div class="landing-hero-copy">
+        <p class="landing-eyebrow">{{ $copy.eyebrow }}</p>
+        <h1 id="cv-title">{{ $copy.name }}</h1>
+        <p class="landing-lead">{{ $copy.lead }}</p>
+        <p class="cv-meta">{{ $copy.location }}</p>
+        <div class="cv-links">
+          <a href="mailto:{{ $copy.email }}">{{ $copy.email }}</a>
+          <a href="{{ $copy.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="{{ $copy.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <div class="landing-actions">
+          <a class="landing-button" href="{{ "cv/Adam-Korba-CV.pdf" | relURL }}">{{ $copy.download }} <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="landing-note">{{ $copy.downloadNote }}</p>
+      </div>
+      <div class="landing-portrait-frame">
+        <img class="landing-portrait" src="{{ "images/adam-korba.webp" | relURL }}" alt="Adam Korba" width="660" height="660">
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-block" aria-labelledby="cv-summary">
+    <h2 id="cv-summary">{{ $copy.summaryTitle }}</h2>
+    <p class="cv-summary">{{ $copy.summary }}</p>
+  </section>
+
+  <section class="cv-block" aria-labelledby="cv-toolbox">
+    <h2 id="cv-toolbox">{{ $copy.toolboxTitle }}</h2>
+    <p>{{ $copy.toolbox }}</p>
+  </section>
+
+  <section class="cv-block" aria-labelledby="cv-experience">
+    <h2 id="cv-experience">{{ $copy.experienceTitle }}</h2>
+    {{ range $copy.experience }}
+    <article class="cv-role">
+      <h3>{{ .title }}</h3>
+      <p class="cv-org">{{ .org }}</p>
+      <p class="cv-meta">{{ .meta }}</p>
+      {{ with .points }}
+      <ul>
+        {{ range . }}<li>{{ . }}</li>{{ end }}
+      </ul>
+      {{ end }}
+    </article>
+    {{ end }}
+  </section>
+
+  <section class="cv-block" aria-labelledby="cv-education">
+    <h2 id="cv-education">{{ $copy.educationTitle }}</h2>
+    {{ range $copy.education }}
+    <article class="cv-role">
+      <h3>{{ .title }}</h3>
+      <p class="cv-meta">{{ .meta }}</p>
+      {{ with .points }}
+      <ul>
+        {{ range . }}<li>{{ . }}</li>{{ end }}
+      </ul>
+      {{ end }}
+    </article>
+    {{ end }}
+  </section>
+
+  <section class="cv-block" aria-labelledby="cv-projects">
+    <h2 id="cv-projects">{{ $copy.projectsTitle }}</h2>
+    {{ range $copy.projects }}
+    <article class="cv-role">
+      <h3>
+        {{- if .url -}}
+        <a href="{{ if hasPrefix .url "http" }}{{ .url }}{{ else }}{{ .url | relURL }}{{ end }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .title }}</a>
+        {{- else -}}
+        {{ .title }}
+        {{- end -}}
+      </h3>
+      <p class="cv-meta">{{ .meta }}</p>
+      <p>{{ .text }}</p>
+    </article>
+    {{ end }}
+  </section>
+
+  <section class="cv-block" aria-labelledby="cv-cert">
+    <h2 id="cv-cert">{{ $copy.certificationTitle }}</h2>
+    <p>{{ $copy.certification }}</p>
+    <p class="landing-services-note"><a href="{{ "cv/Adam-Korba-CV.pdf" | relURL }}">{{ $copy.download }} <span aria-hidden="true">↓</span></a></p>
+  </section>
+</div>
+{{ end }}

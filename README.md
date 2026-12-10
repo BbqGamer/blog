@@ -39,7 +39,9 @@ Automatic language selection applies only to the root homepage. Direct blog
 and article links are never redirected. Manual language choices are remembered
 when browser storage is available.
 
-Landing page copy lives in `data/landing/pl.yaml` and `data/landing/en.yaml`.
+Homepage copy lives in `data/landing/pl.yaml` and `data/landing/en.yaml`.
+The CV pages read `data/cv/`, and freelance services copy lives in `data/services/`.
+The public CV file is `static/cv/Adam-Korba-CV.pdf`.
 
 ## Validation
 
