@@ -1,5 +1,5 @@
 baseURL: https://akorba.pl/
-title: Adam Korba | Wdrożenia AI i aplikacje
+title: Adam Korba | Inżynier AI
 theme: PaperMod
 languageCode: pl-PL
 defaultContentLanguage: pl
@@ -9,55 +9,60 @@ languages:
     languageName: Polski
     languageCode: pl-PL
     weight: 1
+    params:
+      footer:
+        text: "[Niezależne projekty](/services/)"
     menu:
       main:
-        - name: Usługi
-          url: /#uslugi
-          weight: 10
         - name: Blog
           url: /posts/
-          weight: 20
+          weight: 10
+        - name: Kontakt
+          url: /#kontakt
+          weight: 30
+        - name: Usługi
+          url: /services/
+          weight: 40
         - name: Szukaj
           url: /search/
-          weight: 30
+          weight: 50
           params:
             hideOnHome: true
         - name: Tagi
           url: /tags/
-          weight: 40
+          weight: 60
           params:
             hideOnHome: true
-        - name: Kontakt
-          url: /#kontakt
-          weight: 50
   en:
     languageName: English
     languageCode: en-GB
-    title: Adam Korba | AI Implementation & Software Development
+    title: Adam Korba | AI Engineer
     weight: 2
     params:
-      description: "AI implementation, AI-powered applications, AI agents and n8n automation for your business. Adam Korba — let's discuss your project."
+      description: "AI engineer building production LLM agents, evals and enterprise integrations in Python."
+      footer:
+        text: "[Independent projects](/en/services/)"
     menu:
       main:
-        - name: Services
-          url: /en/#uslugi
-          weight: 10
         - name: Blog
           url: /en/posts/
-          weight: 20
+          weight: 10
+        - name: Contact
+          url: /en/#kontakt
+          weight: 30
+        - name: Services
+          url: /en/services/
+          weight: 40
         - name: Search
           url: /en/search/
-          weight: 30
+          weight: 50
           params:
             hideOnHome: true
         - name: Tags
           url: /en/tags/
-          weight: 40
+          weight: 60
           params:
             hideOnHome: true
-        - name: Contact
-          url: /en/#kontakt
-          weight: 50
 
 outputs:
   home:
@@ -66,7 +71,7 @@ outputs:
     - JSON
 
 params:
-  description: "Wdrażam AI w firmach, tworzę aplikacje z funkcjami AI, agentów i automatyzacje n8n. Adam Korba — porozmawiajmy o Twoim projekcie."
+  description: "Inżynier AI. Buduję produkcyjne systemy LLM, ewaluacje i integracje firmowe w Pythonie."
   label:
     text: "Adam Korba"
   author: "Adam Korba"
@@ -77,11 +82,26 @@ params:
   ShowCodeCopyButtons: true
   ShowPageNums: true
   comments: true
+  mainSections:
+    - posts
+  images:
+    - images/og.png
+  schema:
+    publisherType: Person
+    sameAs:
+      - https://github.com/BbqGamer
+      - https://www.linkedin.com/in/adam-korba/
 
   socialIcons:
     - name: github
       title: GitHub
       url: "https://github.com/BbqGamer"
+    - name: linkedin
+      title: LinkedIn
+      url: "https://www.linkedin.com/in/adam-korba/"
+    - name: email
+      title: Email
+      url: "mailto:adam@akorba.pl"
 
 markup:
   goldmark:

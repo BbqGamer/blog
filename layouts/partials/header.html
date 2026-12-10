@@ -97,6 +97,19 @@
                 {{- end }}
 
                 {{- partial "language_switch.html" . }}
+                <div class="header-social">
+                    <div class="social-icons">
+                        <a href="https://github.com/BbqGamer" target="_blank" rel="noopener noreferrer me" title="GitHub">
+                            {{- partial "svg.html" (dict "name" "github") -}}
+                        </a>
+                        <a href="https://www.linkedin.com/in/adam-korba/" target="_blank" rel="noopener noreferrer me" title="LinkedIn">
+                            {{- partial "svg.html" (dict "name" "linkedin") -}}
+                        </a>
+                        <a href="mailto:adam@akorba.pl" title="Email">
+                            {{- partial "svg.html" (dict "name" "email") -}}
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
         {{- $currentPage := . }}

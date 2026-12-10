@@ -3,6 +3,13 @@ title = 'Losowa restauracja w Poznaniu'
 date = 2026-07-27T00:00:00+02:00
 draft = false
 showToc = false
+
+[sitemap]
+  disable = true
+
+[build]
+  list = 'never'
+  render = 'always'
 +++
 
 Nie wiesz gdzie zjeść? Kliknij przycisk, a strona wybierze losową restaurację z listy Visit Poznań.
